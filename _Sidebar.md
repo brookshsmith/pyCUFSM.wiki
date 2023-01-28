@@ -1,10 +1,10 @@
 - Setting up your Environment:
   - [[Python Environment]]
-  - [[Configuring Your IDE]]
   - [[Installing Packages]]
   - [[Running pyCUFSM]]
 - Contributing to the Code
   - [[Forking the Repository]]
+  - [[Configuring Your IDE]]
   - [[Keeping Sync'ed]]
   - [[Creating an Origin Branch]]
   - [[Creating an Upstream Pull Request]]
