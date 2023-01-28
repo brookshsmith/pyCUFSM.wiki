@@ -1,6 +1,6 @@
 - Setting up your Environment:
   - [[Python Environment]]
-  - [[Your IDE]]
+  - [[Configuring Your IDE]]
   - [[Installing Packages]]
   - [[Running pyCUFSM]]
 - Contributing to the Code
