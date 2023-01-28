@@ -1,0 +1,23 @@
+- Setting up your Environment:
+  - [[Python Environment]]
+  - [[Your IDE]]
+  - [[Installing Packages]]
+  - [[Running pyCUFSM]]
+- Contributing to the Code
+  - [[Forking the Repository]]
+  - [[Keeping Sync'ed]]
+  - [[Creating an Origin Branch]]
+  - [[Creating an Upstream Pull Request]]
+- About pyCUFSM
+  - [[A Port from MATLAB]]
+  - [[MATLAB vs Python]]
+  - [[Efficiency Changes]]
+  - [[UI/UX Changes]]
+  - [[Other Changes]]
+- General Structure of CUFSM / pyCUFSM
+  - [[Inputs]]
+  - [[Preprocessing]]
+  - [[Iterating Half-Wavelengths]]
+  - [[Postprocessing]]
+  - [[Displaying Results]]
+  
