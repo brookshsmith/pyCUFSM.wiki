@@ -11,3 +11,8 @@ Once your general Python environment is set up, you're going to want to install 
 ![image](https://user-images.githubusercontent.com/42363318/215238316-2947a465-6fb2-44ca-9205-181331756789.png)
 
 While not required, I would also highly recommend that you install the following extensions, which may just make your life easier:
+1. Code Spell Checker (let's avoid dumb spelling mistakes in our strings, please :-) )
+2. Git Tree Compare (quickly see all the changes you've made in your branch)
+3. Intellicode (helps autocomplete functions as you type)
+4. Jupyter (if you're going to contribute to the Jupyter portions of this repository)
+5. Python Test Explorer (easier way to run tests as you edit)
