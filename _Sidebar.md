@@ -5,7 +5,6 @@
 - Contributing to the Code
   - [[Forking the Repository]]
   - [[Configuring Your IDE]]
-  - [[Keeping Sync'ed]]
   - [[Creating an Origin Branch]]
   - [[Creating an Upstream Pull Request]]
 - About pyCUFSM
