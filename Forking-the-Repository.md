@@ -10,3 +10,4 @@ Like most open-source projects, this project firmly welcomes contributions by AN
 
 ![image](https://user-images.githubusercontent.com/42363318/217163762-560e03e0-b4fc-44ee-849a-6703bdac21fb.png)
 
+4. Remember to regularly re-sync your fork's `master` to our "upstream" `master`
