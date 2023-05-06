@@ -2,7 +2,7 @@
   - [[Python Environment]]
   - [[Installing Packages]]
   - [[Running pyCUFSM]]
-- Contributing to the Code
+- [[Contributing to the Code]]
   - [[Forking the Repository]]
   - [[Configuring Your IDE]]
   - [[Creating an Upstream Pull Request]]
